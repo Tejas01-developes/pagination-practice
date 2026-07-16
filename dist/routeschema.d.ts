@@ -1,0 +1,2 @@
+export declare const routeschema = "\ntype resptype{\n    success:Boolean\n    message:String\n}\ntype frndstype{\nname:String\nemail:String\npassword:String\n}\n\ntype paginationtype{\n    friends:[frndstype!]!\n    totalpage:Int!\n    currentpage:Int!\n}\n\n\ntype Mutation{\n    addfriend(name:String!,email:String!,password:String!):resptype\n}\n\ntype Query{\n    getfriends(page:Int!,limit:Int!):paginationtype!\n}\n";
+//# sourceMappingURL=routeschema.d.ts.map
